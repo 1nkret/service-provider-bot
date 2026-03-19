@@ -1,0 +1,84 @@
+# Survey configuration — edit this file to add/remove services and steps.
+# Each service has a key, localized name, and a list of steps.
+# Step types: "choice" (inline buttons) or "text" (free-form input).
+
+services:
+  - key: consulting
+    name:
+      en: "Consulting"
+      uk: "Консультація"
+      ru: "Консультация"
+    steps:
+      - key: topic
+        question:
+          en: "What topic are you interested in?"
+          uk: "Яка тема вас цікавить?"
+          ru: "Какая тема вас интересует?"
+        type: choice
+        options:
+          - label: { en: "Legal", uk: "Юридична", ru: "Юридическая" }
+            value: legal
+          - label: { en: "Financial", uk: "Фінансова", ru: "Финансовая" }
+            value: financial
+          - label: { en: "Technical", uk: "Технічна", ru: "Техническая" }
+            value: technical
+      - key: details
+        question:
+          en: "Describe your question briefly:"
+          uk: "Коротко опишіть ваше питання:"
+          ru: "Кратко опишите ваш вопрос:"
+        type: text
+      - key: preferred_time
+        question:
+          en: "When is it convenient for you?"
+          uk: "Коли вам зручно?"
+          ru: "Когда вам удобно?"
+        type: choice
+        options:
+          - label: { en: "Morning", uk: "Ранок", ru: "Утро" }
+            value: morning
+          - label: { en: "Afternoon", uk: "День", ru: "День" }
+            value: afternoon
+          - label: { en: "Evening", uk: "Вечір", ru: "Вечер" }
+            value: evening
+
+  - key: repair
+    name:
+      en: "Repair"
+      uk: "Ремонт"
+      ru: "Ремонт"
+    steps:
+      - key: device_type
+        question:
+          en: "What device needs repair?"
+          uk: "Який пристрій потребує ремонту?"
+          ru: "Какое устройство нуждается в ремонте?"
+        type: choice
+        options:
+          - label: { en: "Phone", uk: "Телефон", ru: "Телефон" }
+            value: phone
+          - label: { en: "Laptop", uk: "Ноутбук", ru: "Ноутбук" }
+            value: laptop
+          - label: { en: "Tablet", uk: "Планшет", ru: "Планшет" }
+            value: tablet
+          - label: { en: "Other", uk: "Інше", ru: "Другое" }
+            value: other
+      - key: problem_description
+        question:
+          en: "Describe the problem:"
+          uk: "Опишіть проблему:"
+          ru: "Опишите проблему:"
+        type: text
+      - key: urgency
+        question:
+          en: "How urgent is it?"
+          uk: "Наскільки це терміново?"
+          ru: "Насколько это срочно?"
+        type: choice
+        options:
+          - label: { en: "Urgent", uk: "Терміново", ru: "Срочно" }
+            value: urgent
+          - label: { en: "Normal", uk: "Звичайно", ru: "Обычно" }
+            value: normal
+          - label: { en: "Not urgent", uk: "Не терміново", ru: "Не срочно" }
+            value: not_urgent
